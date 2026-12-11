@@ -151,6 +151,12 @@ export const advisors: TeamMember[] = [
     image: "/images/team/geoffrey-rockwell.webp",
   }),
   define({
+    name: "Jonathan Barry",
+    role: "VP Global Government Affairs and Public Policy, LawZero",
+    section: "advisors",
+    image: "/images/team/jonathan-barry.webp",
+  }),
+  define({
     name: "Prof. Matthias Bethge",
     role: "Professor, University of Tübingen; Founding Director, Tübingen AI Center; ELLIS Fellow",
     section: "advisors",
